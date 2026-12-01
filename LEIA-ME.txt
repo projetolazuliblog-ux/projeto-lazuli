@@ -1,0 +1,14 @@
+PROJETO LAZULI — PACOTE PARA NETLIFY
+
+1. Extraia este ZIP no computador.
+2. Abra seu projeto existente na Netlify e a seção de deploys.
+3. Arraste a pasta extraída que contém index.html, assets e presentations para a área de publicação manual.
+4. Aguarde a publicação e teste o blog pelo endereço do site.
+
+Envie a pasta inteira. Não envie apenas o index.html.
+Não é necessário instalar dependências nem executar build.
+
+Todos os artigos e textos do HTML fornecido foram preservados.
+Imagens foram separadas sem recompressão. A apresentação está em presentations.
+Vídeos e serviços externos precisam de internet.
+Este pacote publica o conteúdo estático atualizado; a edição continua sendo feita nos arquivos e por novo deploy.
